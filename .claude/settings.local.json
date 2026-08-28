@@ -1,7 +1,11 @@
 {
   "permissions": {
     "allow": [
-      "WebFetch(domain:eve.dev)"
+      "WebFetch(domain:eve.dev)",
+      "WebFetch(domain:developer.okta.com)",
+      "WebFetch(domain:devforum.okta.com)",
+      "WebSearch",
+      "WebFetch(domain:support.okta.com)"
     ]
   }
 }
