@@ -4,6 +4,10 @@ An AI-powered chat assistant for managing your Okta organization using natural l
 
 Powered by the [Okta MCP Server](https://github.com/okta/okta-mcp-server) and your choice of LLM (Anthropic, OpenAI, Google, or LiteLLM).
 
+## Demo
+
+https://github.com/user-attachments/assets/3111ba13-7230-4003-82b0-44f45fe2bd2a
+
 ---
 
 ## Quick start
